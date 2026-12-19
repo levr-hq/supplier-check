@@ -1,0 +1,2 @@
+id,company_legal_name,registration_number,country,city,what_they_make,moq_seen,price_seen,source_url,register_checked,verification_level,date_checked,notes
+EXAMPLE,Made-up Example Ltd (delete this row),000000,Country,City,Product,100 pcs,USD 1.00 listed,https://example.com,yes,1,2026-12-14,Example row only
